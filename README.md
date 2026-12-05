@@ -14,7 +14,7 @@ This project documents a Tier 1 SOC investigation into a suspected phishing emai
 ### 1. Email Header & Routing Analysis (MXToolbox)
 Analyzed the raw email headers to trace the delivery hops and identify the originating mail server. The email originated from `fastvps-server.com` (`5.188.28.177`) and passed through `handpay.com.cn` relays before reaching Microsoft Outlook servers, triggering blacklist flags on intermediate hops.
 
-![Email Header Analysis](1-mxtolbox_header.jpg)
+![Email Header Analysis](1-Mxtolbox_header.jpg)
 
 ---
 
